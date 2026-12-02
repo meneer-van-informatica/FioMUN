@@ -92,23 +92,6 @@
       "name": "Special Political and Decolonization Committee"
     },
     {
-      "code": "EC",
-      "description": "",
-      "issues": [
-        {
-          "title": "- Strengthening regulations and corporate accountability for privately owned oil and gas companies"
-        },
-        {
-          "title": "- Reducing environmental waste and general inefficiency in the Global Meat Industry\n"
-        },
-        {
-          "title": "Third topic T.B.A"
-        }
-      ],
-      "level": "Intermediate ",
-      "name": "Ecological Council "
-    },
-    {
       "code": "ECOSOC",
       "description": "",
       "issues": [
@@ -211,7 +194,7 @@
       "name": "Association of Southeast Asian Nations"
     },
     {
-      "code": "WC",
+      "code": "CSW",
       "description": "",
       "issues": [
         {
@@ -225,12 +208,12 @@
         }
       ],
       "level": "Beginner ",
-      "name": "Women's Council "
+      "name": "Commision on the Status of Women "
     }
   ],
   "config": {
     "conference_date": "9, 10 and 11th of April 2027 ",
-    "conference_fee": "40 euro (early bird) ",
+    "conference_fee": "50 euros ",
     "conference_location": "Fioretti College Lisse",
     "contact_email": "fiomun@fioretti.nl",
     "hero_image_url": "",
@@ -275,8 +258,8 @@
       "value": "All levels welcome from beginner to expert"
     },
     {
-      "label": "Early Bird Fee",
-      "value": "40 euros, then 50 euros after Dec (Student Officers 45 euros)"
+      "label": "Registration Fee",
+      "value": "50 euros per delegate (Student Officers 45 euros)"
     }
   ],
   "menu": [
@@ -301,7 +284,7 @@
     "cache": "disabled",
     "contractVersion": 2,
     "databaseVersion": 2,
-    "generatedAt": "2026-12-01T07:06:31.688Z"
+    "generatedAt": "2026-12-02T05:57:44.594Z"
   },
   "pages": {
     "about": {
